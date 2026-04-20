@@ -1,0 +1,22 @@
+import 'package:flutter/material.dart';
+import 'screens/product_page.dart';
+
+void main() => runApp(const PaymentApp());
+
+class PaymentApp extends StatelessWidget {
+  const PaymentApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Payment App',
+      debugShowCheckedModeBanner: false,
+      // Inayos ang syntax ng ThemeData
+      theme: ThemeData(
+        brightness: Brightness.dark,
+        useMaterial3: true,
+      ),
+      home: const ProductPage(),
+    );
+  }
+}
